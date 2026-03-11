@@ -182,7 +182,7 @@ def validar_chave(chave):
 
 def menu():
     print("=" * 60)
-    print("   CIFRA COMPOSTA: VIGENERE + TRANSPOSICAO COLUNAR")
+    print("            CIFRADOR DE TEXTO")
     print("=" * 60)
     print()
     print("  [1] Encriptar texto")
